@@ -4,6 +4,7 @@ This is the wiki that contains the material for introduction to git and github w
 * [Activity 1](activity-1)
 * [Activity 2](activity-2)
 * [Activity 3](activity-3)
+* [Activity 4](activity-4)
 
 ## Resources/Reference
 I got the idea of how to run this workshop by watching Dan Shiffman's videos on git and github
