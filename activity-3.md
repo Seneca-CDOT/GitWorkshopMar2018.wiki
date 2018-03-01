@@ -1,5 +1,3 @@
-#DRAFT
-
 ## Working As a Group
 
 In this activity, we will explore how to work in a group using github. To do this, you will choose a few people and work together to write the out the lyrics to the song "The Itsy Bitsy Spider" (no more than 3 per team, please have at least 2 members).
@@ -72,6 +70,7 @@ Repeat the Review/Fix cycle until the line is correctly placed.
 
 ### Conflicts
 * If there is a merge conflict, reviewer can reject the PR and ask author to fix conflict first. 
+
 
 
 
