@@ -112,7 +112,7 @@ Next time won't you sing with me
 to the last line
 * In the **alpha2** version commit (after the line ```QRS```):
 ```
-WX
+WXY and Z
 ```
 * Now lets go to the pull request tab and start a new pull request
 * Use master as the base
