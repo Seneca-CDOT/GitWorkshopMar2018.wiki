@@ -184,7 +184,7 @@ to the last line
 * Go into alpha2 version
 * In the alphabet.txt add the following(after the line ```QRS```:
 ```
-WX
+WXY and Z
 ```
 to the last line
   * save file
