@@ -45,8 +45,9 @@ You may encounter a conflict. You will know that there is a conflict if you can'
 * Go into the branch with the conflict (git checkout putBranchNameHere)
 * Merge in master branch (git merge master)
 * Fix conflicts by editing file
-* Save, add and commit
-* Push to repo
+* Save, add and commit (```git add song.md```, ```git commit -m "fixed conflicts"```)
+* Push to repo (```git push origin putBranchNameHere```)
+
 
 
 
