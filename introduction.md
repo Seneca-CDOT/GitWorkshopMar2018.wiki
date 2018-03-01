@@ -25,5 +25,5 @@ There are many out there.  recently git has become very popular
 
 * provides infrastructure for sharing repositories user management
 * public vs private repos
-* free for open source **(don't open source your homework...its against academic policy - ie considered to be cheating)**
+* free for open source **(don't open source your homework...it is against academic policy - ie considered to be cheating)**
 * will provide free micro plan (private repos) for students (get it at education.github.com)
