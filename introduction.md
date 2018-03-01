@@ -1,4 +1,4 @@
-https://github.com/Seneca-CDOT/GitWorkshopMar2018/wiki/introduction## Git Vs. Github
+## Git Vs. Github
 
 git is a revision distributed revision control system.
 github provides a web interface that makes working together using git easier to do.
