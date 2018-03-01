@@ -35,6 +35,16 @@ To avoid naming conflict with your branch from activity 3, please name your bran
 
 * Push your code to repo on github: ```git push origin putBranchNameHere```
 * Create a PR for your pull request
+* Assign a reviewer
+
+### Step 5: Resolving "bugs"
+
+If your PR was rejected you will need to fix your bugs
+* Edit the file to fix the bug
+* Add and commit
+* push to the same branch
+
+Note just like using the github interface you do not need to do a new PR.  When you push your code, the PR automatically updates to what is most recent on your branch.  Similarly if master was modified after you submitted your PR, it will be modified when you try to merge them.  This is why sometimes you can commit code that does not have a conflict and have to resolve conflicts because another patch was added before you finished.
 
 ### Step 5: Resolving conflicts
 
