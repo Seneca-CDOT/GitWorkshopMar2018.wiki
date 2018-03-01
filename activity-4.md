@@ -46,7 +46,7 @@ If your PR was rejected you will need to fix your bugs
 
 Note just like using the github interface you do not need to do a new PR.  When you push your code, the PR automatically updates to what is most recent on your branch.  Similarly if master was modified after you submitted your PR, it will be modified when you try to merge them.  This is why sometimes you can commit code that does not have a conflict and have to resolve conflicts because another patch was added before you finished.
 
-### Step 5: Resolving conflicts
+### Step 6: Resolving conflicts
 
 You may encounter a conflict. You will know that there is a conflict if you can't automatically merge your code.  If you are the author, this is what you need to do:
 
