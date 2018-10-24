@@ -79,8 +79,7 @@ LMNOP
 * in the master branch there will be one commit less than the other branch
 
 ## Look at Network graph
-* In the insight tab, click graphs
-* choose network graph
+* In the insight tab, click on network
 * The network graph is a visual representation of your branches
 
 ## Merge, Compare and pull request
